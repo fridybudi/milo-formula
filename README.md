@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/fridybudi/milo-formula/reward.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 
 Entry for the make.fun bounty u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d.
+The entrypoint writes entry.txt for the judge.
 
 ## Run it
 
